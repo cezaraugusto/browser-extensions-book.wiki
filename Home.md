@@ -50,6 +50,10 @@ Current draft regarding Table of Contents
   * Vivaldi (TBD)
   * Brave (TBD)
   * Edge (TBD)
-* (TBD) Chapter 13: Porting an existing Extension
-  * To Chrome
-  * To Firefox
+* (TBD) Chapter 13: Refactoring an existing Extension
+  * From Manifest v2 to Manifest v3
+  * To port to Chrome
+  * To port to Firefox
+* (TBD) Chapter 14: Things you should know as a WebExtensions developer
+  * Contribute with WebExtensions docs on MDN
+  * Contribute with WebExtensions docs on Chrome
