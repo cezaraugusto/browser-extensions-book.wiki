@@ -1,4 +1,4 @@
-Welcome to the web-extensions-for-the-builders wiki!
+Welcome to this book wiki!
 
 Current draft regarding Table of Contents
 
@@ -16,18 +16,17 @@ Current draft regarding Table of Contents
   * The HTML Interface
 * Chapter 3: Hacking the interface 
   * Let's use a boilerplate, so you don't have to worry
-  * Creating a devtools extension
+  * Creating a dev tools extension
   * Creating a theme extension (TBD)
   * Creating a shortcut extension via commands
   * Creating a context menu extension
   * Creating a browser action (browser's toolbar) extension
-  * Creating an page extension to override built-in browser pages
+  * Creating a page extension to override built-in browser pages
   * Creating a notification extension
-  * Creating an extension for the address bar (omnibox)
+  * Creating an extension for the address bar (Omnibox)
 * Chapter 4: Dealing with Events
   * TBD
 * Chapter 5: Communicating data via messages
-  * Native messaging (TBD)
   * Message passing
     * Communicating with the background
     * Communicating with the content scripts
@@ -50,10 +49,6 @@ Current draft regarding Table of Contents
   * Vivaldi (TBD)
   * Brave (TBD)
   * Edge (TBD)
-* (TBD) Chapter 13: Refactoring an existing Extension
-  * From Manifest v2 to Manifest v3
-  * To port to Chrome
-  * To port to Firefox
-* (TBD) Chapter 14: Things you should know as a WebExtensions developer
+* (TBD) Chapter 13: Things you should know as a WebExtensions developer
   * Contribute with WebExtensions docs on MDN
   * Contribute with WebExtensions docs on Chrome
