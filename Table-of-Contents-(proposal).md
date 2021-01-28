@@ -1,5 +1,3 @@
-Welcome to this book wiki!
-
 Current draft regarding Table of Contents
 
 * Chapter 1: Why creating WebExtensions?
