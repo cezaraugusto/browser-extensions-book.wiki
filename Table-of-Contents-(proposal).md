@@ -1,52 +1,78 @@
-Current draft regarding Table of Contents
-
-* Chapter 1: Why creating WebExtensions?
-  * History about Extensions
-  * Why should you consider creating WebExtensions
-  * Extension capabilities
-* Chapter 2: Anatomy of a WebExtension
-  * Manifest file
-    * v2
-    * v3
-  * Background scripts
-  * Content scripts
-  * Web-accessible resources (TBD)
-  * The HTML Interface
-* Chapter 3: Hacking the interface 
-  * Let's use a boilerplate, so you don't have to worry
-  * Creating a dev tools extension
-  * Creating a theme extension (TBD)
-  * Creating a shortcut extension via commands
-  * Creating a context menu extension
-  * Creating a browser action (browser's toolbar) extension
-  * Creating a page extension to override built-in browser pages
-  * Creating a notification extension
-  * Creating an extension for the address bar (Omnibox)
-* Chapter 4: Dealing with Events
-  * TBD
-* Chapter 5: Communicating data via messages
-  * Message passing
-    * Communicating with the background
-    * Communicating with the content scripts
-    * Communicating with the interface
-* Chapter 6: Dealing with permissions
-* Chapter 7: Dealing with data storage
-* Chapter 8: Dealing with internationalization
-* Chapter 9: Deep dive into WebExtension APIs
-* Chapter 10: Deep dive into WebExtensions capabilities
-  * The Manifest file
-  * The Background scripts file
-  * The Content scripts file
-* Chapter 11: WebExtensions Security
-  * TBD
-* Chapter 12: All about Publishing your WebExtension
-  * Quality checks before publishing
-  * Publishing to Chrome Extensions Store
-  * Firefox
-  * Opera (TBD)
-  * Vivaldi (TBD)
-  * Brave (TBD)
-  * Edge (TBD)
-* (TBD) Chapter 13: Things you should know as a WebExtensions developer
-  * Contribute with WebExtensions docs on MDN
-  * Contribute with WebExtensions docs on Chrome
+- **Preface: Welcome**
+    - *A book about cross-browser extension development?*
+        - What are browser extensions?
+        - A few reasons to consider reading this book
+    - *What you should expect from this book?*
+        - What do you need to know before starting?
+        - What this book plans to cover?
+- **Chapter 1: Understanding browser extensions**
+    - *Use-cases of browser extensions*
+        - Successful stories
+        - Major extension capabilities
+    - *How extensions work?*
+        - What are extensions?
+        - Just Web technologies?!
+    - *What extensions can do for you?*
+        - The manifest file
+        - The browser interface
+        - The HTML interface
+    - *Developing your first extension*
+        - An enhanced URL bar
+        - Custom options with an options page
+- **Chapter 2: Diving into web extensions**
+    - What and where is the browser interface?
+    - What and where is the browser (web) interface?
+    - When a new tab needs a new name
+    - The popup page is an extension as we know it
+    - Commands and shortcuts for the win
+    - Context menus are so cool
+    - *Content scripts hack websites interfaces*
+        - Injecting scripts into pages
+        - Injecting CSS into pages
+        - Web accessible resources
+    - *Background scripts lets you talk to the browser*
+        - Background scripts
+        - Background pages
+    - Totally tooling developer tools by creating one yourself
+    - Summary
+    - Getting ready for what's next
+- **Chapter 3: Deep dive into the extensions API**
+    - TBD
+- **Chapter 4: Advanced extension concepts**
+    - *Communication breakdown*
+        - Message passing
+        - Communicating with the web interface
+        - Communicating with. the browser interface
+        - Communicating with the background
+        - Communicating with the content scripts
+        - Communicating with another extension
+    - *Background scripts deep dive*
+        - Event management 101
+        - Communication
+        - Debugging
+        - Background capabilities
+    - *Content scripts deep dive*
+        - Script injection 101
+        - Communication
+        - Debugging
+        - Content scripts capabilities
+        - Dive into Web-accessible resources
+- **Chapter 5: Advanced extension techniques**
+    - Internationalization
+    - Overriding browser settings
+    - Security
+        - Content Security Policy (CSP)
+        - Eval within browser extensions
+        - Best practices
+- **Chapter 6: Publishing an extension**
+    - Quality checks before publishing
+    - Publishing to Chrome Extensions Store
+    - Firefox (TBD)
+    - Edge (TBD)
+    - Safari (TBD)
+    - Opera (TBD)
+    - Vivaldi (TBD)
+    - Brave (TBD)
+    - *More things to know as a WebExtensions developer*
+        - Contribute with WebExtensions docs on MDN
+        - Contribute with WebExtensions docs on Chrome
